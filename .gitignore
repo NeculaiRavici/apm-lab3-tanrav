@@ -1,0 +1,6 @@
+vivado_project/
+*.vvp
+*.vcd
+.Xil/
+*.jou
+*.log
